@@ -4,7 +4,7 @@ A grim roguelike about the High Council's war with the Absolute. Free, no ads.
 
 This is the version that plays on an iPhone or iPad, or in any up-to-date browser:
 
-**https://goetian-codex.pages.dev/**
+**https://levyathin.github.io/goetian-codex/**
 
 **On iPhone and iPad** (iOS 16.4 or newer)
 
